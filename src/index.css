@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-bg-main: #050608;
+  --color-bg-card: #111418;
+  --color-bg-sidebar: #0a0c10;
+  --color-accent: #00f2ff;
+  --color-accent-glow: rgba(0, 242, 255, 0.2);
+  --color-text-main: #e0e6ed;
+  --color-text-dim: #8892b0;
+  --color-border-main: #232a35;
+  --color-success: #00ff9d;
+  --color-success-dim: rgba(0, 255, 157, 0.1);
+}
+
+body {
+  @apply bg-bg-main text-text-main antialiased selection:bg-accent/30 selection:text-accent font-sans;
+}
+
+/* Custom Scrollbar for the futuristic terminal feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-bg-main;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-border-main rounded-full hover:bg-zinc-600 transition-colors;
+}

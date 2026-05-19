@@ -1,0 +1,11 @@
+{
+  "name": "SaaSum AI",
+  "description": "Futuristic UI dashboard for a touchless PC controller using hand gestures and voice commands.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
